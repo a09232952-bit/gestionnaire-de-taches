@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/gestionnaire-de-taches/static/css/main.c6375849.css",
+    "main.js": "/gestionnaire-de-taches/static/js/main.107f3cad.js",
+    "index.html": "/gestionnaire-de-taches/index.html",
+    "main.c6375849.css.map": "/gestionnaire-de-taches/static/css/main.c6375849.css.map",
+    "main.107f3cad.js.map": "/gestionnaire-de-taches/static/js/main.107f3cad.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c6375849.css",
+    "static/js/main.107f3cad.js"
+  ]
+}

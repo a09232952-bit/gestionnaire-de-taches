@@ -1,0 +1,156 @@
+.liste-container {
+  padding: 25px 30px;
+}
+
+.liste-container h2 {
+  color: #2c3e50;
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.aucune-tache {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #f8f9fa;
+  border-radius: 12px;
+  margin: 20px 0;
+  color: #666;
+  font-size: 1.1rem;
+}
+
+.section-taches {
+  margin-bottom: 30px;
+}
+
+.section-titre {
+  font-size: 1.3rem;
+  color: #2c3e50;
+  margin-bottom: 15px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #eaeaea;
+}
+
+.section-titre.termine {
+  color: #10b981;
+  border-bottom-color: #10b981;
+}
+
+.taches-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.taches-list.termine .tache-item {
+  opacity: 0.8;
+}
+
+.tache-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background-color: #f8f9fa;
+  border-radius: 10px;
+  border-left: 4px solid #4a6cf7;
+  transition: all 0.3s ease;
+}
+
+.tache-item:hover {
+  background-color: #f0f4ff;
+  transform: translateX(5px);
+}
+
+.tache-item.termine {
+  border-left-color: #10b981;
+}
+
+.tache-content {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-grow: 1;
+}
+
+.checkbox-tache {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  accent-color: #10b981;
+}
+
+.texte-tache {
+  font-size: 1.05rem;
+  color: #2c3e50;
+}
+
+.tache-item.termine .texte-tache {
+  text-decoration: line-through;
+  color: #666;
+}
+
+.btn-supprimer {
+  background-color: #ff6b6b;
+  color: white;
+  border: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.btn-supprimer:hover {
+  background-color: #ff5252;
+  transform: scale(1.1);
+}
+
+.stats-taches {
+  display: flex;
+  justify-content: space-around;
+  background-color: #f8f9fa;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 30px;
+  border-top: 1px solid #eaeaea;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.stat-valeur {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #4a6cf7;
+}
+
+@media (max-width: 768px) {
+  .liste-container {
+    padding: 20px;
+  }
+  
+  .tache-item {
+    padding: 12px 15px;
+  }
+  
+  .stats-taches {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
